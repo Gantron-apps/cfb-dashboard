@@ -1,7 +1,7 @@
 {
- "running": true,
+ "running": false,
  "started": "2026-12-05T15:00:02Z",
- "eta": "2026-12-05T15:11:26Z",
- "finished": null,
- "run": null
+ "eta": null,
+ "finished": "2026-12-05T15:09:35Z",
+ "run": 1796483350
 }
